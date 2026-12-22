@@ -1,6 +1,31 @@
-# Studienplaner – Updates
+# Studienplaner (Android)
 
-Öffentliche Downloads der Android-App Studienplaner.
+Native Android-App für den Studienplaner. Sie teilt die Daten mit der Web-App und unterstützt helles und dunkles Design.
 
-- `studienplaner.apk` – aktuelle App zum Installieren
-- `version.json` – Versionsnummer, Größe und SHA-256-Prüfsumme
+## Was die App kann
+
+- **Heute**: Termine und Aufgaben des Tages, nächster Termin, fällige Aufgaben
+- **Woche**: Wochenraster mit Terminen, Uhrzeiten, Räumen und Farben
+- **Kalender**: Monatsansicht mit den Einträgen je Tag
+- **Module**: Noten, ECTS, Themen, Notizen, Wissenslücken und Links
+- **Lerncoach**: fällige Karten wiederholen und offene Wissenslücken ansehen
+- **Aufgaben und Termine**: anlegen, bearbeiten, abhaken und löschen
+- **Papierkorb**: Gelöschtes wiederherstellen oder endgültig löschen
+- **Erinnerungen**: lokale Benachrichtigungen für Termine und Aufgaben
+- **Updates**: Die App sucht und installiert neue Versionen.
+
+## Daten mit der Web-App
+
+Die App nutzt dasselbe Konto wie die Web-App. Änderungen werden mit den Daten der Web-App zusammengeführt und über die gemeinsame Cloud gespeichert. Ohne Verbindung bleiben die zuletzt geladenen Daten und lokale Änderungen auf dem Gerät erhalten und werden später abgeglichen.
+
+## Download
+
+Die aktuelle APK liegt in diesem Repository:
+
+https://github.com/BANANIBOII/studienplaner-updates/raw/main/studienplaner.apk
+
+Die Datei `version.json` nennt Version, Größe und SHA-256-Prüfsumme.
+
+## Updates
+
+Beim Start und höchstens einmal pro Tag prüft die App `version.json`. Ist eine höhere Version verfügbar, lädt sie die neue APK, prüft ihre Prüfsumme und öffnet die Android-Installation. In den Einstellungen lässt sich die Suche auch von Hand starten.
